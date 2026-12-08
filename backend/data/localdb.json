@@ -1,0 +1,754 @@
+{
+  "users": [
+    {
+      "_id": "6b167baeb58380dc2ad98e55",
+      "name": "Aarav Sharma (Admin)",
+      "email": "admin@interviewiq.ai",
+      "passwordHash": "$2a$10$7n2vCYcCJPHTNGTEzT/JTeBW6r5EoLaOP83ozRwCtHFU29DMSZOGS",
+      "role": "admin",
+      "targetRole": "Engineering Manager",
+      "experienceLevel": "Senior (5+ yrs)",
+      "skills": [
+        "System Design",
+        "Node.js",
+        "MongoDB",
+        "React.js"
+      ],
+      "bio": "Platform administrator & technical interviewer.",
+      "isActive": true,
+      "lastLoginAt": "2026-12-07T10:00:49.540Z",
+      "resetTokenHash": null,
+      "resetTokenExpiresAt": null,
+      "createdAt": "2026-12-07T09:26:06.695Z",
+      "updatedAt": "2026-12-07T10:00:49.550Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e56",
+      "name": "Chetan Bansal",
+      "email": "demo@interviewiq.ai",
+      "passwordHash": "$2a$10$Sm9dkYSEYMdaqBccW8WbvecApI3Cm2l8PPYNd.wMok3H7J7nCTO4m",
+      "role": "user",
+      "targetRole": "Full Stack Developer",
+      "experienceLevel": "Fresher",
+      "skills": [
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB"
+      ],
+      "bio": "Aspiring Full Stack Engineer preparing for product-company interviews.",
+      "isActive": true,
+      "lastLoginAt": "2026-12-07T20:06:26.059Z",
+      "resetTokenHash": null,
+      "resetTokenExpiresAt": null,
+      "createdAt": "2026-12-07T09:26:06.861Z",
+      "updatedAt": "2026-12-07T20:06:26.060Z"
+    },
+    {
+      "_id": "6b167bafb58380dc2ad98e73",
+      "role": "user",
+      "targetRole": "Full Stack Developer",
+      "experienceLevel": "Fresher",
+      "skills": [],
+      "bio": "",
+      "isActive": true,
+      "lastLoginAt": "2026-12-07T09:26:07.445Z",
+      "resetTokenHash": null,
+      "resetTokenExpiresAt": null,
+      "createdAt": "2026-12-07T09:26:07.445Z",
+      "updatedAt": "2026-12-07T09:26:07.445Z",
+      "name": "Test User",
+      "email": "tester_1796635567091@interviewiq.ai",
+      "passwordHash": "$2a$10$gz15W1x3POir8Ra0TfpQUOjR2DcrKRQBLMemsf3IJWrMqAhgKYnuS"
+    },
+    {
+      "_id": "6b1683593f658732def89ee6",
+      "role": "user",
+      "targetRole": "Full Stack Developer",
+      "experienceLevel": "Fresher",
+      "skills": [],
+      "bio": "",
+      "isActive": true,
+      "lastLoginAt": "2026-12-07T09:58:49.990Z",
+      "resetTokenHash": null,
+      "resetTokenExpiresAt": null,
+      "createdAt": "2026-12-07T09:58:49.990Z",
+      "updatedAt": "2026-12-07T09:58:49.990Z",
+      "name": "chetan bansal",
+      "email": "ankitbansal347@gmail.com",
+      "passwordHash": "$2a$10$y6J06LJqM1GRbMWKpj0DAuh5hb4xGTIIGfX/NWFNgsP1crhKuP3sC"
+    }
+  ],
+  "resumes": [],
+  "interviews": [
+    {
+      "_id": "6b1683793f658732def89ee9",
+      "createdAt": "2026-12-07T09:59:21.221Z",
+      "updatedAt": "2026-12-07T09:59:21.221Z",
+      "userId": "6b1683593f658732def89ee6",
+      "jobRole": "Full Stack Developer",
+      "experienceLevel": "Fresher",
+      "interviewType": "HR",
+      "difficulty": "Medium",
+      "totalQuestions": 5,
+      "resumeId": null,
+      "status": "in_progress",
+      "currentQuestionIndex": 1,
+      "durationSeconds": 0,
+      "overallScore": null,
+      "isDemoMode": true
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e5a",
+      "createdAt": "2026-12-05T09:26:06.862Z",
+      "updatedAt": "2026-12-05T09:26:06.862Z",
+      "userId": "6b167baeb58380dc2ad98e56",
+      "jobRole": "Frontend React Engineer",
+      "experienceLevel": "Junior (1-2 yrs)",
+      "interviewType": "Technical",
+      "difficulty": "Medium",
+      "totalQuestions": 3,
+      "status": "completed",
+      "currentQuestionIndex": 3,
+      "durationSeconds": 540,
+      "overallScore": 84,
+      "isDemoMode": true,
+      "completedAt": "2026-12-05T09:26:06.862Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e57",
+      "createdAt": "2026-12-02T09:26:06.862Z",
+      "updatedAt": "2026-12-02T09:26:06.862Z",
+      "userId": "6b167baeb58380dc2ad98e56",
+      "jobRole": "Full Stack Developer",
+      "experienceLevel": "Fresher",
+      "interviewType": "Technical",
+      "difficulty": "Medium",
+      "totalQuestions": 3,
+      "status": "completed",
+      "currentQuestionIndex": 3,
+      "durationSeconds": 540,
+      "overallScore": 76,
+      "isDemoMode": true,
+      "completedAt": "2026-12-02T09:26:06.862Z"
+    }
+  ],
+  "interviewQuestions": [
+    {
+      "_id": "6b167baeb58380dc2ad98e58",
+      "userAnswer": "React uses Virtual DOM diffing with unique keys to minimize DOM updates, while Express routes requests sequentially through middleware functions before centralized error handlers.",
+      "transcriptUsed": false,
+      "answeredAt": "2026-12-02T09:26:06.862Z",
+      "evaluation": {
+        "technicalAccuracy": 78,
+        "communicationQuality": 74,
+        "relevance": 77,
+        "problemSolving": 75,
+        "measurableClarity": 74,
+        "feedback": "Clear explanation covering core mechanics. Adding concrete trade-offs or edge cases would elevate it further.",
+        "improvedAnswer": "Start with O(n) heuristic diffing and key stability in React, then explain Express (req, res, next) chains and 4-arg error middleware.",
+        "strengths": [
+          "Accurate terminology",
+          "Concise structure"
+        ],
+        "gaps": [
+          "Could include concrete performance edge cases"
+        ]
+      },
+      "createdAt": "2026-12-07T09:26:06.867Z",
+      "updatedAt": "2026-12-07T09:26:06.867Z",
+      "interviewId": "6b167baeb58380dc2ad98e57",
+      "order": 1,
+      "questionText": "Explain how React reconciliation and Express middleware architecture support scalable Full Stack Developer applications.",
+      "topic": "Technical",
+      "expectedKeyPoints": [
+        "Virtual DOM keys",
+        "Middleware pipeline",
+        "Error boundary & next(err)"
+      ]
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e5b",
+      "userAnswer": "React uses Virtual DOM diffing with unique keys to minimize DOM updates, while Express routes requests sequentially through middleware functions before centralized error handlers.",
+      "transcriptUsed": false,
+      "answeredAt": "2026-12-05T09:26:06.862Z",
+      "evaluation": {
+        "technicalAccuracy": 86,
+        "communicationQuality": 82,
+        "relevance": 85,
+        "problemSolving": 83,
+        "measurableClarity": 82,
+        "feedback": "Clear explanation covering core mechanics. Adding concrete trade-offs or edge cases would elevate it further.",
+        "improvedAnswer": "Start with O(n) heuristic diffing and key stability in React, then explain Express (req, res, next) chains and 4-arg error middleware.",
+        "strengths": [
+          "Accurate terminology",
+          "Concise structure"
+        ],
+        "gaps": [
+          "Could include concrete performance edge cases"
+        ]
+      },
+      "createdAt": "2026-12-07T09:26:06.878Z",
+      "updatedAt": "2026-12-07T09:26:06.878Z",
+      "interviewId": "6b167baeb58380dc2ad98e5a",
+      "order": 1,
+      "questionText": "Explain how React reconciliation and Express middleware architecture support scalable Frontend React Engineer applications.",
+      "topic": "Technical",
+      "expectedKeyPoints": [
+        "Virtual DOM keys",
+        "Middleware pipeline",
+        "Error boundary & next(err)"
+      ]
+    },
+    {
+      "_id": "6b1683793f658732def89eea",
+      "userAnswer": "",
+      "transcriptUsed": false,
+      "answeredAt": null,
+      "evaluation": {
+        "technicalAccuracy": null,
+        "communicationQuality": null,
+        "relevance": null,
+        "problemSolving": null,
+        "measurableClarity": null,
+        "feedback": "",
+        "improvedAnswer": "",
+        "strengths": [],
+        "gaps": []
+      },
+      "createdAt": "2026-12-07T09:59:21.235Z",
+      "updatedAt": "2026-12-07T09:59:21.235Z",
+      "interviewId": "6b1683793f658732def89ee9",
+      "order": 1,
+      "questionText": "Tell me about yourself and what motivates you to pursue this role right now.",
+      "topic": "Motivation (Medium)",
+      "expectedKeyPoints": [
+        "Relevant trajectory",
+        "Concrete skills",
+        "Role alignment"
+      ]
+    }
+  ],
+  "interviewFeedbacks": [
+    {
+      "_id": "6b167baeb58380dc2ad98e5c",
+      "createdAt": "2026-12-05T09:26:06.862Z",
+      "interviewId": "6b167baeb58380dc2ad98e5a",
+      "userId": "6b167baeb58380dc2ad98e56",
+      "overallScore": 84,
+      "technicalScore": 86,
+      "communicationScore": 82,
+      "problemSolvingScore": 83,
+      "relevanceScore": 85,
+      "strongPoints": [
+        "Solid foundational grasp of JS & React",
+        "Direct, structured responses"
+      ],
+      "weakAreas": [
+        "Edge-case depth and scalability trade-offs"
+      ],
+      "recommendedTopics": [
+        "Event Loop & Microtasks",
+        "MongoDB Indexing",
+        "System Design Basics"
+      ],
+      "improvementRoadmap": [
+        {
+          "week": "Week 1",
+          "focus": "Core JS & Async",
+          "actionItem": "Solve 5 closure and promise-chaining drills."
+        },
+        {
+          "week": "Week 2",
+          "focus": "Backend Architecture",
+          "actionItem": "Review REST status codes, JWT flow, and query indexing."
+        }
+      ],
+      "summaryNote": "Sample baseline evaluation stored for dashboard analytics.",
+      "isDemoMode": true
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e59",
+      "createdAt": "2026-12-02T09:26:06.862Z",
+      "interviewId": "6b167baeb58380dc2ad98e57",
+      "userId": "6b167baeb58380dc2ad98e56",
+      "overallScore": 76,
+      "technicalScore": 78,
+      "communicationScore": 74,
+      "problemSolvingScore": 75,
+      "relevanceScore": 77,
+      "strongPoints": [
+        "Solid foundational grasp of JS & React",
+        "Direct, structured responses"
+      ],
+      "weakAreas": [
+        "Edge-case depth and scalability trade-offs"
+      ],
+      "recommendedTopics": [
+        "Event Loop & Microtasks",
+        "MongoDB Indexing",
+        "System Design Basics"
+      ],
+      "improvementRoadmap": [
+        {
+          "week": "Week 1",
+          "focus": "Core JS & Async",
+          "actionItem": "Solve 5 closure and promise-chaining drills."
+        },
+        {
+          "week": "Week 2",
+          "focus": "Backend Architecture",
+          "actionItem": "Review REST status codes, JWT flow, and query indexing."
+        }
+      ],
+      "summaryNote": "Sample baseline evaluation stored for dashboard analytics.",
+      "isDemoMode": true
+    }
+  ],
+  "questionBank": [
+    {
+      "_id": "6b167baeb58380dc2ad98e5d",
+      "topic": "Data Structures and Algorithms",
+      "difficulty": "Easy",
+      "question": "How do you find two numbers in an array that add up to a specific target in O(n) time?",
+      "answer": "Use a Hash Map to store each visited number and its index. For each element x, check if (target - x) already exists in the map.",
+      "explanation": "A brute-force nested loop takes O(n^2) time. By trading O(n) extra space for a hash map lookup, each element is processed once in O(1) average lookup time, yielding O(n) overall time complexity.",
+      "tags": [
+        "arrays",
+        "hash-map",
+        "two-sum"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e5e",
+      "topic": "Data Structures and Algorithms",
+      "difficulty": "Medium",
+      "question": "Explain how a Least Recently Used (LRU) Cache achieves O(1) get and put operations.",
+      "answer": "Combine a Hash Map (key -> node reference) with a Doubly Linked List ordered from most recently used (head) to least recently used (tail).",
+      "explanation": "The hash map provides O(1) lookup by key, while the doubly linked list allows O(1) removal and insertion at the head when a node is accessed or evicted from the tail.",
+      "tags": [
+        "cache",
+        "linked-list",
+        "hash-map"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e5f",
+      "topic": "Data Structures and Algorithms",
+      "difficulty": "Hard",
+      "question": "How does Dijkstra’s algorithm work and why does it fail on graphs with negative edge weights?",
+      "answer": "Dijkstra greedily relaxes the unvisited vertex with the smallest tentative distance using a min-priority queue. It assumes adding an edge never decreases path cost, which breaks with negative weights.",
+      "explanation": "Once Dijkstra marks a node as settled, it never revisits it. A negative edge discovered later could create a shorter path to an already settled node. Use Bellman-Ford when negative edges exist.",
+      "tags": [
+        "graphs",
+        "shortest-path",
+        "greedy"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e60",
+      "topic": "JavaScript",
+      "difficulty": "Easy",
+      "question": "What is the difference between == and ===, and how does closure work in JavaScript?",
+      "answer": "== performs type coercion before comparison, while === checks both value and type strictly. A closure is a function bundled with its lexical environment, retaining access to outer variables after the outer function returns.",
+      "explanation": "Closures power private state, factory functions, and React hooks. Strict equality (===) prevents subtle coercion bugs like \"\" == 0 evaluating to true.",
+      "tags": [
+        "equality",
+        "closures",
+        "lexical-scope"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e61",
+      "topic": "JavaScript",
+      "difficulty": "Medium",
+      "question": "Explain the JavaScript Event Loop, Macrotasks, and Microtasks.",
+      "answer": "The call stack executes synchronous code; Web APIs handle async callbacks. After each macrotask (setTimeout, I/O), the event loop drains the entire microtask queue (Promise.then, queueMicrotask) before rendering or starting the next macrotask.",
+      "explanation": "Understanding microtask priority explains why Promise.resolve().then(...) always runs before setTimeout(..., 0).",
+      "tags": [
+        "event-loop",
+        "promises",
+        "async"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e62",
+      "topic": "React.js",
+      "difficulty": "Easy",
+      "question": "Why does React require unique keys when rendering lists, and why should array indices be avoided for dynamic lists?",
+      "answer": "Keys help React’s reconciliation algorithm identify which items changed, were added, or removed. Using array indices causes state and DOM mismatches if items are reordered or inserted.",
+      "explanation": "Stable unique IDs preserve component identity across renders and avoid unnecessary DOM mutations or stale form input values.",
+      "tags": [
+        "reconciliation",
+        "keys",
+        "virtual-dom"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e63",
+      "topic": "React.js",
+      "difficulty": "Medium",
+      "question": "When should you use useMemo and useCallback, and what is the cost of overusing them?",
+      "answer": "Use useMemo for expensive derived calculations and useCallback to preserve function reference equality for memoized child components (React.memo) or effect dependencies. Overuse adds memory overhead and comparison cost.",
+      "explanation": "Measure performance first with React Profiler before adding memoization everywhere.",
+      "tags": [
+        "hooks",
+        "performance",
+        "memoization"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e64",
+      "topic": "Node.js",
+      "difficulty": "Medium",
+      "question": "How does Node.js handle concurrency with a single JavaScript thread?",
+      "answer": "Node.js delegates non-blocking I/O to the OS kernel via libuv and uses a small C++ thread pool (default 4 threads) for blocking operations like fs, crypto, and DNS lookup.",
+      "explanation": "While JS execution is single-threaded, I/O happens asynchronously in parallel, allowing thousands of concurrent connections without per-request OS threads. CPU-heavy tasks should use Worker Threads.",
+      "tags": [
+        "libuv",
+        "event-loop",
+        "concurrency"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e65",
+      "topic": "Node.js",
+      "difficulty": "Easy",
+      "question": "What is the difference between process.nextTick() and setImmediate()?",
+      "answer": "process.nextTick() runs immediately after the current operation before the event loop continues, whereas setImmediate() runs in the check phase after I/O callbacks.",
+      "explanation": "Recursive process.nextTick() calls can starve the event loop, while setImmediate() yields to pending I/O events.",
+      "tags": [
+        "timers",
+        "event-loop",
+        "node-internals"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e66",
+      "topic": "Express.js",
+      "difficulty": "Easy",
+      "question": "How does middleware chaining work in Express.js and how is centralized error handling implemented?",
+      "answer": "Middleware functions receive (req, res, next) and execute sequentially. Error-handling middleware takes 4 parameters (err, req, res, next) and must be registered after routes.",
+      "explanation": "Passing an error to next(err) skips remaining regular middleware and jumps directly to the 4-argument error handler, keeping error formatting and HTTP status codes consistent.",
+      "tags": [
+        "middleware",
+        "error-handling",
+        "rest-api"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e67",
+      "topic": "Express.js",
+      "difficulty": "Medium",
+      "question": "How do you protect an Express API from common web vulnerabilities like XSS, brute force, and oversized payloads?",
+      "answer": "Use helmet() for security headers, express-rate-limit on auth routes, cors() with explicit allowed origins, express.json({ limit }) to cap body size, and strict schema validation.",
+      "explanation": "Defense-in-depth combines transport, header, rate, and payload validation layers before hitting business logic.",
+      "tags": [
+        "security",
+        "helmet",
+        "rate-limiting"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e68",
+      "topic": "MongoDB",
+      "difficulty": "Medium",
+      "question": "When should you embed documents vs. reference them in MongoDB schema design?",
+      "answer": "Embed data that is bounded, small, and frequently read together (1-to-few). Reference documents when relationships are unbounded (1-to-many/many-to-many) or updated independently.",
+      "explanation": "Embedding avoids joins ($lookup) and supports atomic single-document updates, while referencing prevents hitting the 16MB BSON document limit.",
+      "tags": [
+        "schema-design",
+        "embedding",
+        "referencing"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e69",
+      "topic": "MongoDB",
+      "difficulty": "Hard",
+      "question": "How does the MongoDB Aggregation Pipeline work, and how do indexes improve $match performance?",
+      "answer": "Aggregation processes documents through sequential stages ($match, $group, $sort, $project). Placing $match and $sort early allows MongoDB to use B-tree indexes before scanning documents.",
+      "explanation": "Always filter early with $match and project only needed fields to minimize memory passed between pipeline stages.",
+      "tags": [
+        "aggregation",
+        "indexes",
+        "performance"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e6a",
+      "topic": "SQL",
+      "difficulty": "Easy",
+      "question": "What is the difference between WHERE and HAVING clauses in SQL?",
+      "answer": "WHERE filters individual rows before grouping, whereas HAVING filters grouped aggregates after GROUP BY is applied.",
+      "explanation": "For example, filter active students with WHERE first, then use HAVING AVG(score) > 80 after grouping by department.",
+      "tags": [
+        "clauses",
+        "aggregation",
+        "queries"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e6b",
+      "topic": "SQL",
+      "difficulty": "Medium",
+      "question": "Explain INNER JOIN, LEFT JOIN, and how window functions differ from GROUP BY.",
+      "answer": "INNER JOIN returns matching rows from both tables; LEFT JOIN keeps all left rows with NULLs for non-matches. Window functions (OVER()) compute aggregates across partitions without collapsing individual rows.",
+      "explanation": "Window functions like ROW_NUMBER() and RANK() are ideal for top-N per category queries.",
+      "tags": [
+        "joins",
+        "window-functions",
+        "relational"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e6c",
+      "topic": "Operating Systems",
+      "difficulty": "Medium",
+      "question": "What are the four Coffman conditions required for a deadlock, and how can deadlocks be prevented?",
+      "answer": "Mutual exclusion, Hold and Wait, No Preemption, and Circular Wait. Breaking any one condition (most commonly Circular Wait via resource ordering) prevents deadlock.",
+      "explanation": "In practice, systems enforce lock acquisition order or use timeouts/deadlock detection graphs.",
+      "tags": [
+        "deadlock",
+        "concurrency",
+        "processes"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e6d",
+      "topic": "Operating Systems",
+      "difficulty": "Easy",
+      "question": "Compare Processes and Threads in an operating system.",
+      "answer": "Processes have isolated virtual memory spaces and higher context-switch overhead. Threads within the same process share heap/code memory and only maintain separate stacks and registers.",
+      "explanation": "Because threads share memory, synchronization primitives (mutexes, semaphores) are required to prevent race conditions.",
+      "tags": [
+        "processes",
+        "threads",
+        "memory"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e6e",
+      "topic": "DBMS",
+      "difficulty": "Medium",
+      "question": "Explain ACID properties in database transactions and database normalization (1NF, 2NF, 3NF).",
+      "answer": "ACID stands for Atomicity, Consistency, Isolation, and Durability. Normalization removes redundancy: 1NF (atomic values), 2NF (no partial dependency), 3NF (no transitive dependency).",
+      "explanation": "Higher normal forms reduce update anomalies, though selective denormalization is sometimes used for read-heavy analytics.",
+      "tags": [
+        "acid",
+        "normalization",
+        "transactions"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e6f",
+      "topic": "Computer Networks",
+      "difficulty": "Easy",
+      "question": "Walk through what happens when you type a URL in the browser (DNS, TCP, TLS, HTTP).",
+      "answer": "Browser resolves domain via DNS cache/recursive resolver, opens a TCP connection (3-way handshake), negotiates TLS encryption for HTTPS, sends an HTTP request, and renders the returned HTML/assets.",
+      "explanation": "Understanding each step helps diagnose latency bottlenecks such as DNS lookup time, TLS handshake, or TTFB.",
+      "tags": [
+        "http",
+        "dns",
+        "tcp-tls"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e70",
+      "topic": "Computer Networks",
+      "difficulty": "Medium",
+      "question": "Compare TCP and UDP, and explain why HTTP/3 switched to QUIC over UDP.",
+      "answer": "TCP guarantees ordered, reliable delivery with congestion control; UDP is connectionless and low-latency without ordering guarantees. QUIC builds encryption and independent streams over UDP to eliminate TCP head-of-line blocking.",
+      "explanation": "HTTP/3 over QUIC enables faster 0-RTT/1-RTT connection establishment and seamless network switching on mobile.",
+      "tags": [
+        "tcp",
+        "udp",
+        "quic"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e71",
+      "topic": "HR Questions",
+      "difficulty": "Easy",
+      "question": "How do you structure a strong answer to \"Tell me about a challenging bug or conflict you solved\"?",
+      "answer": "Use the STAR method: Situation (context), Task (your responsibility), Action (specific steps you took), and Result (measurable outcome and what you learned).",
+      "explanation": "Keep the focus on ownership, collaborative communication, root-cause thinking, and concrete impact rather than blaming teammates.",
+      "tags": [
+        "star-method",
+        "behavioral",
+        "communication"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    },
+    {
+      "_id": "6b167baeb58380dc2ad98e72",
+      "topic": "HR Questions",
+      "difficulty": "Medium",
+      "question": "Why should we hire you, and where do you see your engineering career in 3 years?",
+      "answer": "Align your proven technical strengths and real project outcomes with the team’s immediate problems, then express a realistic growth trajectory toward deeper architecture, ownership, and mentoring.",
+      "explanation": "Avoid generic buzzwords; cite specific projects, technologies, and measurable results you delivered.",
+      "tags": [
+        "motivation",
+        "career-goals",
+        "fit"
+      ],
+      "createdBy": null,
+      "createdAt": "2026-12-07T09:26:06.885Z",
+      "updatedAt": "2026-12-07T09:26:06.885Z"
+    }
+  ],
+  "bookmarks": [
+    {
+      "_id": "6b167bb0b58380dc2ad98e7d",
+      "userId": "6b167bafb58380dc2ad98e73",
+      "questionId": "6b167baeb58380dc2ad98e60",
+      "bookmarked": true,
+      "completed": false,
+      "createdAt": "2026-12-07T09:26:08.099Z"
+    },
+    {
+      "_id": "6b1711d0c8de17d2863bbd05",
+      "userId": "6b167baeb58380dc2ad98e56",
+      "questionId": "6b167baeb58380dc2ad98e5d",
+      "bookmarked": false,
+      "completed": true,
+      "createdAt": "2026-12-07T20:06:40.079Z"
+    }
+  ],
+  "adminLogs": [
+    {
+      "_id": "6b1683793f658732def89ee8",
+      "createdAt": "2026-12-07T09:59:21.208Z",
+      "eventType": "AI_CALL",
+      "actorId": "6b1683593f658732def89ee6",
+      "feature": "interview-question",
+      "providerMode": "demo-fallback",
+      "latencyMs": 1,
+      "success": true,
+      "details": "GEMINI_API_KEY absent — served clearly labeled demo fallback."
+    },
+    {
+      "_id": "6b16835a3f658732def89ee7",
+      "createdAt": "2026-12-07T09:58:50.013Z",
+      "eventType": "USER_ACTION",
+      "actorId": "6b1683593f658732def89ee6",
+      "feature": "register",
+      "details": "New user registered: ankitbansal347@gmail.com"
+    },
+    {
+      "_id": "6b167bb0b58380dc2ad98e7b",
+      "createdAt": "2026-12-07T09:26:08.023Z",
+      "eventType": "AI_CALL",
+      "actorId": "6b167bafb58380dc2ad98e73",
+      "feature": "final-report",
+      "providerMode": "demo-fallback",
+      "latencyMs": 0,
+      "success": true,
+      "details": "GEMINI_API_KEY absent — served clearly labeled demo fallback."
+    },
+    {
+      "_id": "6b167bafb58380dc2ad98e79",
+      "createdAt": "2026-12-07T09:26:07.971Z",
+      "eventType": "AI_CALL",
+      "actorId": "6b167bafb58380dc2ad98e73",
+      "feature": "interview-question",
+      "providerMode": "demo-fallback",
+      "latencyMs": 0,
+      "success": true,
+      "details": "GEMINI_API_KEY absent — served clearly labeled demo fallback."
+    },
+    {
+      "_id": "6b167bafb58380dc2ad98e78",
+      "createdAt": "2026-12-07T09:26:07.932Z",
+      "eventType": "AI_CALL",
+      "actorId": "6b167bafb58380dc2ad98e73",
+      "feature": "answer-evaluation",
+      "providerMode": "demo-fallback",
+      "latencyMs": 0,
+      "success": true,
+      "details": "GEMINI_API_KEY absent — served clearly labeled demo fallback."
+    },
+    {
+      "_id": "6b167bafb58380dc2ad98e75",
+      "createdAt": "2026-12-07T09:26:07.769Z",
+      "eventType": "AI_CALL",
+      "actorId": "6b167bafb58380dc2ad98e73",
+      "feature": "interview-question",
+      "providerMode": "demo-fallback",
+      "latencyMs": 0,
+      "success": true,
+      "details": "GEMINI_API_KEY absent — served clearly labeled demo fallback."
+    },
+    {
+      "_id": "6b167bafb58380dc2ad98e74",
+      "createdAt": "2026-12-07T09:26:07.452Z",
+      "eventType": "USER_ACTION",
+      "actorId": "6b167bafb58380dc2ad98e73",
+      "feature": "register",
+      "details": "New user registered: tester_1796635567091@interviewiq.ai"
+    }
+  ]
+}

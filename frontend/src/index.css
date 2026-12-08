@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    background-color: #090D18;
+    color: #f1f5f9;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #090D18;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+  }
+}
+
+.iq-glass {
+  background: linear-gradient(145deg, rgba(17, 24, 39, 0.78), rgba(9, 13, 24, 0.88));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.iq-grid-bg {
+  background-image:
+    radial-gradient(circle at 15% 12%, rgba(59, 130, 246, 0.14), transparent 36%),
+    radial-gradient(circle at 85% 18%, rgba(139, 92, 246, 0.14), transparent 34%),
+    radial-gradient(circle at 50% 90%, rgba(6, 182, 212, 0.10), transparent 40%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+}
+
+.iq-btn-primary {
+  background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 55%, #06B6D4 100%);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.28);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+.iq-btn-primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(139, 92, 246, 0.36);
+}
+
+.iq-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

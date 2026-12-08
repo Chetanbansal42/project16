@@ -1,0 +1,14 @@
+INTERVIEWIQ — Major Project Report Bibliography & References (IEEE Style)
+
+[1] Meta Platforms, Inc., "React Documentation: Learn React and Hooks Reference," 2024. [Online]. Available: https://react.dev/
+[2] Vite Contributors, "Vite: Next Generation Frontend Tooling," 2025. [Online]. Available: https://vite.dev/guide/
+[3] OpenJS Foundation, "Express 4.x API Reference," 2024. [Online]. Available: https://expressjs.com/en/4x/api.html
+[4] MongoDB, Inc., "MongoDB Manual: Schema Design and Indexes," 2024. [Online]. Available: https://www.mongodb.com/docs/manual/
+[5] Automattic / Mongoose Contributors, "Mongoose ODM Documentation (v8.x)," 2024. [Online]. Available: https://mongoosejs.com/docs/guide.html
+[6] M. Jones, J. Bradley, and N. Sakimura, "JSON Web Token (JWT) — RFC 7519," Internet Engineering Task Force (IETF), May 2015. [Online]. Available: https://datatracker.ietf.org/doc/html/rfc7519
+[7] OWASP Foundation, "OWASP API Security Top 10 (2023 Edition)," 2023. [Online]. Available: https://owasp.org/API-Security/editions/2023/en/0x11-t10/
+[8] Google AI for Developers, "Gemini API Documentation: Structured JSON Output," 2024. [Online]. Available: https://ai.google.dev/gemini-api/docs/structured-output
+[9] Tailwind Labs, "Tailwind CSS Documentation," 2024. [Online]. Available: https://tailwindcss.com/docs
+[10] Microsoft Corporation, "Monaco Editor Documentation," 2024. [Online]. Available: https://microsoft.github.io/monaco-editor/
+[11] EngineerMan, "Piston Code Execution Engine API," GitHub Repository, 2024. [Online]. Available: https://github.com/engineer-man/piston
+[12] Node.js Foundation, "Node.js Test Runner (node:test) Documentation," 2024. [Online]. Available: https://nodejs.org/api/test.html
